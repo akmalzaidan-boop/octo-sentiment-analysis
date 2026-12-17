@@ -3,3 +3,5 @@ torch
 transformers
 huggingface_hub
 safetensors
+pandas
+plotly
