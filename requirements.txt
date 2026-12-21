@@ -4,4 +4,7 @@ transformers
 huggingface_hub
 safetensors
 pandas
+openpyxl
 plotly
+matplotlib
+wordcloud
