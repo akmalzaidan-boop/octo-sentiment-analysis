@@ -16,7 +16,6 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification
 # =========================================================
 st.set_page_config(
     page_title="OCTO Sentiment Analysis",
-    page_icon="📊",
     layout="wide",
 )
 
