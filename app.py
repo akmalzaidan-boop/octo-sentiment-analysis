@@ -137,7 +137,7 @@ def render_wordcloud(texts, title):
 # =========================================================
 # HEADER + MODEL STATUS
 # =========================================================
-st.title("📊 OCTO Sentiment Analysis")
+st.title("OCTO Sentiment Analysis")
 st.write(
     "Analisis sentimen ulasan pengguna OCTO Mobile menggunakan "
     "model Deep Learning IndoBERT yang telah melalui fine-tuning."
